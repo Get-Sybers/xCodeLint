@@ -66,7 +66,7 @@ jobs:
       - name: Select Xcode
         run: |
           xcode="/Applications/Xcode_$(cat .xcode-version).app"
-          [[ -d "${xcode}" ]] || { echo "::error::${xcode} is not on this runner, which holds $(ls -d /Applications/Xcode*.app | tr '\n' ' ')"; exit 1; }
+          [[ -d "${xcode}" ]] || { echo "::error::${xcode} is not on this runner, which holds $(printf '%s ' /Applications/Xcode*.app)"; exit 1; }
           echo "DEVELOPER_DIR=${xcode}/Contents/Developer" >> "$GITHUB_ENV"
 
       - name: Cache Swift packages
