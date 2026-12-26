@@ -1,3 +1,4 @@
+---
 name: Release
 
 # Runs the gate from any branch. With `publish`, on main, it publishes the newest version of CHANGELOG.md as the
