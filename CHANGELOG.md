@@ -8,6 +8,7 @@ All notable changes to this project are recorded in this file. The format follow
 ### Changed
 
 - The checks of a pull request come from [BalrogsGate](https://github.com/Get-Sybers/BalrogsGate), as in the other repositories: the hooks every repository runs, the secrets of the whole history, the share of comments, Markdown, links and spelling, then XCodeLint on itself. `make conform` runs XCodeLint.
+- A pull request of Dependabot needs no entry in this file, because it cannot write one.
 
 ## [0.4.0] - 2026-12-14
 
