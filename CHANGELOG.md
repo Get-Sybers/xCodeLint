@@ -5,7 +5,13 @@ All notable changes to this project are recorded in this file. The format follow
 
 ## [Unreleased]
 
+### Changed
+
+- The checks of a pull request come from [BalrogsGate](https://github.com/Get-Sybers/BalrogsGate), as in the other repositories: the hooks every repository runs, the secrets of the whole history, the share of comments, Markdown, links and spelling, then XCodeLint on itself. `make conform` runs XCodeLint.
+- A pull request of Dependabot needs no entry in this file, because it cannot write one.
+
 ## [0.4.0] - 2026-12-14
+
 ### Added
 
 - Three rules read the paths a repository names: a relative link, image, reference definition or `src` and `href` of a tag in a Markdown file that names no file or folder of the repository; a code span in a Markdown file that names a path found neither from the root, nor from the file's folder, nor from a folder of the new setting `path-roots`; and a string under a key of a JSON file that the new setting `data-paths` names, which is not there. The new setting `code-spans` names the Markdown files read for code spans.
@@ -16,6 +22,7 @@ All notable changes to this project are recorded in this file. The format follow
 - The structural lint of `swift-ci.yml` builds XCodeLint and runs it on the repository on macOS, in place of a script the repository does not hold.
 
 ## [0.3.0] - 2026-12-13
+
 ### Added
 
 - XCodeLint reads the Xcode projects, schemes and test plans of a repository, asking `xcodebuild` and `swift package` through `xcrun`, and finds a project Xcode cannot read, missing paths and packages, two files a target compiles or copies to one name, documents, scripts and the Info.plist copied into a product, an app icon that is not there, a package inside a target's folder, and schemes and test plans that name what is gone.
@@ -23,11 +30,13 @@ All notable changes to this project are recorded in this file. The format follow
 - The setting `xcodebuild` turns the questions to Xcode off.
 
 ## [0.2.0] - 2026-12-13
+
 ### Added
 
 - `--settings <file>` reads the settings from a file other than `.xcodelint.json`, given as a path from the repository root.
 
 ## [0.1.0] - 2026-12-13
+
 ### Added
 
 - `XCodeLint` checks a repository's files for duplicates, required files, the licence, the changelog, tracking markers, plan wording, long comment blocks, sibling path dependencies, `get`-prefixed names, property lists and one type to a Swift file, and reads what is particular to the repository from its `.xcodelint.json`.

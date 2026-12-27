@@ -1,3 +1,4 @@
+---
 - id: xcodelint
   name: XCodeLint
   description: Lints the files of the repository against its .xcodelint.json.

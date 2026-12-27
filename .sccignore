@@ -1,0 +1,2 @@
+# scc takes the path pattern `Packages/*/Sources/` in a string for the start of a comment.
+Tests/XCodeLintTests/SettingsTests.swift
